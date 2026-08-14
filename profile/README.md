@@ -1,6 +1,6 @@
 <div align="center">
 
-# JavaLabs.io 
+# JavaLabs.io
 
 ### A Java-first laboratory for building, experimenting, and understanding software systems.
 
@@ -38,11 +38,12 @@ Projects focused on understanding how backend and distributed-system concepts be
 | Project                                                                           | What I explored                                                                |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | **[Spike Fallback Engine](https://github.com/JavaLabs-io/spike-fallback-engine)** | Graceful degradation under concurrent load using a simplified bulkhead pattern |
-| **[RateLimiter](https://github.com/JavaLabs-io/RateLimiter)**                     | Request throttling and API rate-limiting concepts with Junit tests                             |
+| **[RateLimiter](https://github.com/JavaLabs-io/RateLimiter)**                     | Request throttling and API rate-limiting concepts with Junit tests             |
 | **[RequestWindowMonitor](https://github.com/JavaLabs-io/RequestWindowMonitor)**   | Tracking requests within a rolling time window                                 |
 | **[LoadBalancer](https://github.com/JavaLabs-io/LoadBalancer)**                   | Round-robin request distribution across servers                                |
 | **[QueueSimulator](https://github.com/JavaLabs-io/QueueSimulator)**               | Priority handling and dynamic queue operations                                 |
 | **[target-api](https://github.com/JavaLabs-io/target-api)**                       | Spring Boot REST API used as a target for load-testing experiments             |
+| **[DataSeeder](https://github.com/JavaLabs-io/DataSeeder)**                       | Generating test data for backend and load-testing experiments                  |
 
 ---
 
@@ -50,9 +51,9 @@ Projects focused on understanding how backend and distributed-system concepts be
 
 Small implementations focused on understanding communication at a lower level.
 
-| Project                                                                   | What I explored                                               |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| **[Mircro-web-Server](https://github.com/JavaLabs-io/Mircro-web-Server)** | Network sockets and handling HTTP requests                    |
+| Project                                                                   | What I explored                                          |
+| ------------------------------------------------------------------------- | -------------------------------------------------------- |
+| **[Mircro-web-Server](https://github.com/JavaLabs-io/Mircro-web-Server)** | Network sockets and handling HTTP requests               |
 | **[network-contagion](https://github.com/JavaLabs-io/network-contagion)** | Simulating infection spread through a tree-based network |
 
 ---
@@ -66,6 +67,7 @@ Practical command-line utilities built around problems developers encounter whil
 | **[base64-cli](https://github.com/JavaLabs-io/base64-cli)**               | Base64 encoding and decoding for debugging tokens, JWTs, and authentication headers |
 | **[OTPGenerator](https://github.com/JavaLabs-io/OTPGenerator)**           | Secure 6-digit OTP generation using `SecureRandom`                                  |
 | **[PasswordGenerator](https://github.com/JavaLabs-io/PasswordGenerator)** | Random password generation and basic security utility concepts                      |
+| **[time-humanizer](https://github.com/JavaLabs-io/time-humanizer)**       | Converting millisecond timestamps into human-readable relative time                 |
 
 ---
 
